@@ -41,6 +41,16 @@
 
     `python main.py`
 
+     ![app_window](https://github.com/user-attachments/assets/a3292c80-a494-4a2f-a1b3-48e619c823a2)
 
+2. Click "Start" button to open the main control screen on your web browser. 
+   * "Reload Config" Button: 
+   * "Suggest Match" Button: 
+   * "Player 1" Selection:
+   * "Player 1 Name" Form: 
+   * "Player 2" Selection:
+   * "Player 2 Name" Form: 
+   * "Round" Selection: 
+   * "Best Of" Selection: 
 
-
+![image](https://github.com/user-attachments/assets/ef2adfa0-a8f6-45a0-90b8-2fb68e0b5b23)
