@@ -80,4 +80,13 @@
 ***
 
 
-**Update AC images (only if you want to use Card View Scene that shows AC data) **
+**Update AC images on CardView Scene**
+1. Name AC image files as the "Player Entry#" and place them in "main/AC" folder.
+    Example: "01.png" for Player with Entry# "1", "02.png" for Player with Entry# "2", etc. 
+
+
+***
+
+**Update Map Pool**
+1. Update map image files in the "main/maps" folder. To add more maps, all map image files can be found in "resources/allmaps" folder. 
+
