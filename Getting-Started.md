@@ -71,5 +71,13 @@
 
 
 **Edit Player Entry**
-1. Open "main/entries.csv" and edit player entry information. 
+1. Open "main/entries.csv" and edit player entry information. Only players with Check-In value "1" will be loaded. 
+
     ![entries](https://github.com/user-attachments/assets/bc2d9ed1-657f-489b-af40-31f0b832e07b)
+
+2. Go to the main control screen on your browser and click "Reload Config" Button to load the updated player entry information. 
+
+***
+
+
+**Update AC images (only if you want to use Card View Scene that shows AC data) **
