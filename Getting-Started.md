@@ -80,7 +80,7 @@
 ***
 
 
-**Update AC images on CardView Scene**
+**Update AC images**
 1. Name AC image files as the "Player Entry#" and place them in "main/AC" folder.
     Example: "01.png" for Player with Entry# "1", "02.png" for Player with Entry# "2", etc. 
 
