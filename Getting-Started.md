@@ -66,3 +66,10 @@
    * "Match Log Table" Toggle: Show a matchup table based on the match log file "main/matchlog.txt".
 
 ![image](https://github.com/user-attachments/assets/ef2adfa0-a8f6-45a0-90b8-2fb68e0b5b23)
+
+***
+
+
+**Edit Player Entry**
+1. Open "main/entries.csv" and edit player entry information. 
+    ![entries](https://github.com/user-attachments/assets/bc2d9ed1-657f-489b-af40-31f0b832e07b)
