@@ -104,7 +104,7 @@
 
    * Game (HotKey: Alt+G): Shows Game Screen with only Clock overlay
    * CardView (HotKey: Alt+M): Shows matchup information such as player names, AC images, player's comments and selected maps
-   * Match (HotKey: Alt+M): Shows Game Screen with overlays to display player names, match info, AP gage and ACS gage
+   * Match (HotKey: Alt+M): Shows Game Screen with overlays to display player names, match info, AP and ACS gauges
    * Browser (HotKey: Alt+B): Shows browser
 
 Example of "CardView" Scene
