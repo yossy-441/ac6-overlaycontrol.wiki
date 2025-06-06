@@ -2,6 +2,11 @@
 1. Install Git (https://git-scm.com/)
 2. Install Python (https://www.python.org/downloads/) Version 3.13.3+ is recommended. 
 
+   Check the Check Box to "Add Python X.X to PATH".
+
+ ![win_installer](https://github.com/user-attachments/assets/255ea967-1833-4fee-9c8b-d46aa3994881)
+
+
 ***
 
 **Installation**
@@ -90,3 +95,20 @@
 **Update Map Pool**
 1. Update map image files in the "main/maps" folder. To add more maps, all map image files can be found in "resources/allmaps" folder. 
 
+
+***
+
+**OBS Scenes**
+
+Game (HotKey: Alt+G): Shows Game Screen with only Clock overlay 
+CardView (HotKey: Alt+M): Shows matchup information such as player names, AC images, player's comments and selected maps
+Match (HotKey: Alt+M): Shows Game Screen with overlays to display player names, match info, AP gage and ACS gage
+Browser (HotKey: Alt+B): Shows browser
+
+Example of "CardView" Scene
+
+![cardview](https://github.com/user-attachments/assets/f6e19c8f-4f07-4f1f-9cb3-afe7945b9c63)
+
+Example of "Match" Scene
+
+![matchview](https://github.com/user-attachments/assets/5cde2337-d5c9-4a7a-94b1-02e56212d719)
