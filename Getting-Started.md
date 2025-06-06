@@ -13,11 +13,13 @@
 1. Download or clone the repository to your local drive.
 
     `cd <path to your working directory>`
+
     `git clone https://github.com/yossy-441/ac6-overlaycontrol.git`
 
 2. Open the cloned directory and run the following python script to install dependent python packages. 
 
     `cd ac6-overlaycontrol`
+
     `python install_packages.py`
 
 ***
